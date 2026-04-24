@@ -1,0 +1,28 @@
+
+html, body {
+    margin: 0px;
+    background-color: #2F4F30;
+    color: white;
+}
+
+.titulo {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    font-size: 25px;
+}
+
+.carta {
+    position: relative;
+    width: 120px;
+    margin-left: -75px; 
+
+}
+
+#computadora-cartas, #jugador-cartas {
+    height: 200px;
+    display: flex;          /* Alinea las cartas en fila */
+    justify-content: center; /* Centra el mazo de cartas */
+    padding: 20px;          /* Les da aire por los lados */
+}
